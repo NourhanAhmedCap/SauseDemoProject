@@ -1,0 +1,2 @@
+[artifacts] Saved video: artifacts\videos\test_valid_login_20251212_183737.webm
+[artifacts] Deleted video (keep_on_pass=False & test passed): artifacts\videos\test_valid_login_20251212_183737.webm

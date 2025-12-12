@@ -1,0 +1,3 @@
+[artifacts] Saved screenshot: artifacts\screenshots\test_valid_login_20251212_183614.png
+[artifacts] Saved trace: artifacts\traces\test_valid_login_20251212_183614.zip
+[artifacts] Saved video: artifacts\videos\test_valid_login_20251212_183614.webm

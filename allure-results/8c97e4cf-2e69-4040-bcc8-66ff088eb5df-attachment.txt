@@ -1,0 +1,1 @@
+[artifacts] Saved screenshot: artifacts\screenshots\test_CountOfItems_20251212_183624.png

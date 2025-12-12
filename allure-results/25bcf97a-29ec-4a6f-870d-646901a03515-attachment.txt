@@ -1,0 +1,1 @@
+[artifacts] Saved screenshot: artifacts\screenshots\test_NameOfItems_20251212_183811.png

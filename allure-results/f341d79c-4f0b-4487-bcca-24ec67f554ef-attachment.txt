@@ -1,0 +1,1 @@
+[artifacts] Saved screenshot: artifacts\screenshots\test_allmenueitemsPresent_20251212_183221.png
