@@ -10,6 +10,10 @@ class DashBoard(BasicsMethods, Assertion):
     Items = '.inventory_item'
     Cart = ".shopping_cart_link"
     Filter = ".product_sort_container"
+    Tweeter= '.social_twitter'
+    FB = '.social_facebook'
+    Linkedin = '.social_linkedin'
+    Footer= '.footer_copy'
     
 
     def __init__(self, page: Page):

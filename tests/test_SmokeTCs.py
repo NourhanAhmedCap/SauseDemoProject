@@ -108,3 +108,22 @@ def test_NameOfItems(config, test_data, page_max_Chromium):
     with allure.step("Log Out"):
         pages.basics.clickwithid( pages.dashboard.Menu)
         pages.basics.clickwithid( pages.menu.LogOut)
+
+def test_SocialMediaConected(config, test_data, page_max_Chromium):
+    page= page_max_Chromium
+    pages= init_pages(page)
+    user = test_data["login"]["valid_user"]
+    with allure.step("Open Swag Labs"):
+        pages.login.open(config["base_url"])
+    with allure.step("Login with valid credentials"): 
+        pages.login.login(username=user["username"], password=user["password"])
+    with allure.step("Verify that TweeterIcon is present"):
+        pages.assertions.AssertVisible(pages.dashboard.Tweeter)
+    with allure.step("Verify that FaceBookIcon is present"):
+        pages.assertions.AssertVisible(pages.dashboard.FB)
+    with allure.step("Verify that LinkedinIcon is present"):
+        pages.assertions.AssertVisible(pages.dashboard.Linkedin)
+    with allure.step("Verify that Footer has correct Value"):
+        pages.assertions.AssetHasValue(pages.dashboard.Footer,"© 2025 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy")
+
+        

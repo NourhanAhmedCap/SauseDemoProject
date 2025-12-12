@@ -14,3 +14,7 @@ class Assertion:
 
     def AssetHaveCount(self, Locator:str, count):
             expect(self.page.locator(Locator)).to_have_count(count)
+    def AssetHasValue(self, Locator:str, text):
+            expect(self.page.locator(Locator)).to_contain_text(text)
+
+    
