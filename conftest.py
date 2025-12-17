@@ -69,7 +69,7 @@ def page_max_Chromium(request, playwright_instance: Playwright, config):
 
     browser = playwright_instance.chromium.launch(
         # use headless from config if you want to control UI mode
-        headless=config["headless"],            # 🔧 if you prefer default headless, you can omit this line
+        headless=config["headless"],          
         args=["--start-maximized"],
     )
 

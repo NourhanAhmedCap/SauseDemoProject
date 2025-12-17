@@ -10,7 +10,7 @@ class Assertion:
         expect(self.page.locator(Locator)).to_be_visible()
 
     def AsserttohavenamewithFilter(self, items_locator, filter_text: str):
-        expect(self.page.locator(items_locator).filter(has_text=filter_text)).to_be_visible
+        expect(self.page.locator(items_locator).filter(has_text=filter_text)).to_be_visible()
 
     def AssetHaveCount(self, Locator:str, count):
             expect(self.page.locator(Locator)).to_have_count(count)

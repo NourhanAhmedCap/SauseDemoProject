@@ -17,7 +17,6 @@ def test_valid_login (config, test_data, page_max_Chromium):
         pages.basics.clickwithid( pages.dashboard.Menu)
         pages.basics.clickwithid( pages.menu.LogOut)
 
-    
 def test_allmenueitemsPresent (config, test_data, page_max_Chromium):
     page = page_max_Chromium
     pages = init_pages(page)
@@ -40,7 +39,6 @@ def test_allmenueitemsPresent (config, test_data, page_max_Chromium):
         pages.assertions.AssertVisible( pages.menu.Reset)
     with allure.step("Log Out"):
         pages.basics.clickwithid( pages.menu.LogOut)
-
 
 def test_DashboardElemnets(config, test_data, page_max_Chromium):
     page = page_max_Chromium
@@ -81,8 +79,6 @@ def test_CountOfItems(config, test_data, page_max_Chromium):
     with allure.step("Log Out"):
         pages.basics.clickwithid( pages.dashboard.Menu)
         pages.basics.clickwithid( pages.menu.LogOut)
-
-
 
 def test_NameOfItems(config, test_data, page_max_Chromium):
     page = page_max_Chromium
